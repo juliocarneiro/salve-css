@@ -2,6 +2,11 @@
 
 All notable changes to salve-css. The project follows [semantic versioning](https://semver.org/).
 
+## 0.2.1
+
+- First version published from CI with npm Trusted Publishing and a provenance attestation, so you can check which commit it was built from.
+- No changes to the library itself.
+
 ## create-salve 0.1.1
 
 - The Veloz template starts on Veloz 0.1.3, its security release.

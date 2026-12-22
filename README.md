@@ -86,7 +86,7 @@ Pick a framework (HTML, JavaScript, React, Vue, Svelte, Next.js, Astro or Veloz)
 Pin a version in production:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/salve-css@0.2.0/dist/salve.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/salve-css@0.2.1/dist/salve.min.css">
 ```
 
 ### npm

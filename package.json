@@ -1,6 +1,6 @@
 {
   "name": "salve-css",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "CSS that eases the pain: a pure-CSS design system that fixes the everyday pains of styling the web. Cascade layers, OKLCH themes, intrinsic layouts, native accessible components, ready-made animations and utilities. Zero build, SSR-ready.",
   "type": "module",
   "main": "dist/salve.css",
