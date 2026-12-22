@@ -1,6 +1,6 @@
 {
   "name": "create-salve",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Start a project with salve-css (and salve-icons) in one command: npm create salve@latest. HTML, JavaScript, React, Vue, Svelte, Next.js, Astro or Veloz, or add salve to the project you already have.",
   "keywords": [
     "salve",
