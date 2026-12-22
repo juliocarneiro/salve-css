@@ -2,6 +2,12 @@
 
 All notable changes to salve-css. The project follows [semantic versioning](https://semver.org/).
 
+## create-salve 0.1.1
+
+- The Veloz template starts on Veloz 0.1.3, its security release.
+- The Vite templates (JavaScript, React, Vue, Svelte, Veloz) require Vite 8.3.7 or newer, which fixes a remote code execution flaw in the dev server.
+- Published from CI with npm Trusted Publishing and provenance.
+
 ## 0.2.0
 
 A release focused on making salve complete for real applications. No class from 0.1 changed behavior.
